@@ -2,7 +2,7 @@
  "id": "20261130-1000-605832",
  "file": "s/20261130-1000-605832.jpg",
  "quando": "2026-11-30T10:00+01:00",
- "stato": "in_pubblicazione",
+ "stato": "pubblicata",
  "tipo": "lista",
  "titolo": "Cosa ti portiamo",
  "sottotitolo": "",
@@ -13,5 +13,8 @@
  ],
  "cta": "Rispondi a questa storia",
  "tentativi": 0,
- "versione_api": "v26.0"
+ "versione_api": "v26.0",
+ "media_id": "17933336730436552",
+ "pubblicata_il": "2026-11-30T09:01:19.388599+00:00",
+ "errore": ""
 }
