@@ -2,7 +2,7 @@
  "id": "20261201-1000-0cdf65",
  "file": "s/20261201-1000-0cdf65.jpg",
  "quando": "2026-12-01T10:00+01:00",
- "stato": "in_pubblicazione",
+ "stato": "pubblicata",
  "tipo": "lista",
  "titolo": "Come funziona",
  "sottotitolo": "",
@@ -13,5 +13,8 @@
  ],
  "cta": "Prenota: scrivici in DM",
  "tentativi": 0,
- "versione_api": "v26.0"
+ "versione_api": "v26.0",
+ "media_id": "18184930144440259",
+ "pubblicata_il": "2026-12-01T09:01:10.368086+00:00",
+ "errore": ""
 }
