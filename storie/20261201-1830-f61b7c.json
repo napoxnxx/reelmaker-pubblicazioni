@@ -2,12 +2,15 @@
  "id": "20261201-1830-f61b7c",
  "file": "s/20261201-1830-f61b7c.jpg",
  "quando": "2026-12-01T18:30+01:00",
- "stato": "in_pubblicazione",
+ "stato": "pubblicata",
  "tipo": "fotogramma",
  "titolo": "Il momento che tutti ricorderanno",
  "sottotitolo": "Interviste comiche agli invitati, durante la tua festa.",
  "punti": [],
  "cta": "Rispondi a questa storia",
  "tentativi": 0,
- "versione_api": "v26.0"
+ "versione_api": "v26.0",
+ "media_id": "17890674423689426",
+ "pubblicata_il": "2026-12-01T17:31:04.426807+00:00",
+ "errore": ""
 }
