@@ -2,12 +2,15 @@
  "id": "20261202-1000-4fe402",
  "file": "s/20261202-1000-4fe402.jpg",
  "quando": "2026-12-02T10:00+01:00",
- "stato": "in_pubblicazione",
+ "stato": "pubblicata",
  "tipo": "testo",
  "titolo": "La festa finisce, il video resta",
  "sottotitolo": "Le interviste ai tuoi invitati diventano reel da riguardare e condividere.",
  "punti": [],
  "cta": "Prenota: scrivici in DM",
  "tentativi": 0,
- "versione_api": "v26.0"
+ "versione_api": "v26.0",
+ "media_id": "18378796675209595",
+ "pubblicata_il": "2026-12-02T09:01:10.766524+00:00",
+ "errore": ""
 }
