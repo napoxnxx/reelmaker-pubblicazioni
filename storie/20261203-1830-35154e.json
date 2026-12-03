@@ -2,7 +2,7 @@
  "id": "20261203-1830-35154e",
  "file": "s/20261203-1830-35154e.jpg",
  "quando": "2026-12-03T18:30+01:00",
- "stato": "in_pubblicazione",
+ "stato": "pubblicata",
  "tipo": "lista",
  "titolo": "Scrivici e dicci",
  "sottotitolo": "",
@@ -13,5 +13,8 @@
  ],
  "cta": "Rispondi a questa storia",
  "tentativi": 0,
- "versione_api": "v26.0"
+ "versione_api": "v26.0",
+ "media_id": "18430965496156371",
+ "pubblicata_il": "2026-12-03T17:30:57.396372+00:00",
+ "errore": ""
 }
