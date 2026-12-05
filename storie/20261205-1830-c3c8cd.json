@@ -2,12 +2,15 @@
  "id": "20261205-1830-c3c8cd",
  "file": "s/20261205-1830-c3c8cd.jpg",
  "quando": "2026-12-05T18:30+01:00",
- "stato": "in_pubblicazione",
+ "stato": "pubblicata",
  "tipo": "fotogramma",
  "titolo": "Un reel così, ma alla tua festa",
  "sottotitolo": "Prenota le interviste comiche per il tuo evento.",
  "punti": [],
  "cta": "Prenota: scrivici in DM",
  "tentativi": 0,
- "versione_api": "v26.0"
+ "versione_api": "v26.0",
+ "media_id": "18151055770602883",
+ "pubblicata_il": "2026-12-05T17:30:56.993653+00:00",
+ "errore": ""
 }
