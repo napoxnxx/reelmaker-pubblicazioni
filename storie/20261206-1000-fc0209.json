@@ -2,7 +2,7 @@
  "id": "20261206-1000-fc0209",
  "file": "s/20261206-1000-fc0209.jpg",
  "quando": "2026-12-06T10:00+01:00",
- "stato": "in_pubblicazione",
+ "stato": "pubblicata",
  "tipo": "lista",
  "titolo": "Cosa ti portiamo",
  "sottotitolo": "",
@@ -13,5 +13,8 @@
  ],
  "cta": "Scrivici la data della tua festa",
  "tentativi": 0,
- "versione_api": "v26.0"
+ "versione_api": "v26.0",
+ "media_id": "17957815191337171",
+ "pubblicata_il": "2026-12-06T09:01:01.251490+00:00",
+ "errore": ""
 }
