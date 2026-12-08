@@ -1,8 +1,8 @@
 {
  "id": "20261108-1830-529b32",
  "file": "s/20261108-1830-529b32.jpg",
- "quando": "2026-11-08T18:30+01:00",
- "stato": "pubblicata",
+ "quando": "2026-12-11T18:30+01:00",
+ "stato": "programmata",
  "tipo": "fotogramma",
  "titolo": "Dedica in spagnolo per il festeggiato",
  "sottotitolo": "Gli invitati si improvvisano poliglotti. I risultati sono imprevedibili.",
@@ -12,5 +12,6 @@
  "versione_api": "v26.0",
  "media_id": "18055237358816030",
  "pubblicata_il": "2026-11-08T17:30:47.201924+00:00",
- "errore": ""
+ "errore": "",
+ "riciclata": 1
 }

@@ -1,8 +1,8 @@
 {
  "id": "20261111-1830-b83b33",
  "file": "s/20261111-1830-b83b33.jpg",
- "quando": "2026-11-11T18:30+01:00",
- "stato": "pubblicata",
+ "quando": "2026-12-13T18:30+01:00",
+ "stato": "programmata",
  "tipo": "testo",
  "titolo": "Il format è semplice",
  "sottotitolo": "Noi, un microfono e i tuoi invitati. Il resto lo fanno loro, tra imbarazzo e risate.",
@@ -12,5 +12,6 @@
  "versione_api": "v26.0",
  "media_id": "18152175268522577",
  "pubblicata_il": "2026-11-11T17:30:42.983934+00:00",
- "errore": ""
+ "errore": "",
+ "riciclata": 1
 }
