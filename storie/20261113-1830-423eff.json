@@ -2,7 +2,7 @@
  "id": "20261113-1830-423eff",
  "file": "s/20261113-1830-423eff.jpg",
  "quando": "2026-12-15T18:30+01:00",
- "stato": "in_pubblicazione",
+ "stato": "pubblicata",
  "tipo": "fotogramma",
  "titolo": "Per la serata perfetta serve...",
  "sottotitolo": "Gli invitati completano la frase. Alcune risposte non le avremmo mai immaginate.",
@@ -10,8 +10,8 @@
  "cta": "Rispondi a questa storia",
  "tentativi": 0,
  "versione_api": "v26.0",
- "media_id": "17965007907210429",
- "pubblicata_il": "2026-11-13T17:30:50.757250+00:00",
+ "media_id": "17905533489387063",
+ "pubblicata_il": "2026-12-15T17:30:37.228576+00:00",
  "errore": "",
  "riciclata": 1
 }
