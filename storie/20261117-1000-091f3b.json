@@ -2,7 +2,7 @@
  "id": "20261117-1000-091f3b",
  "file": "s/20261117-1000-091f3b.jpg",
  "quando": "2026-12-19T10:00+01:00",
- "stato": "in_pubblicazione",
+ "stato": "pubblicata",
  "tipo": "lista",
  "titolo": "Come funziona",
  "sottotitolo": "Prenotare è facile, senza giri strani.",
@@ -14,8 +14,8 @@
  "cta": "Scrivici la data in DM",
  "tentativi": 0,
  "versione_api": "v26.0",
- "media_id": "17913402900565776",
- "pubblicata_il": "2026-11-17T09:01:00.571270+00:00",
+ "media_id": "18025720211982843",
+ "pubblicata_il": "2026-12-19T09:00:47.120837+00:00",
  "errore": "",
  "riciclata": 1
 }
