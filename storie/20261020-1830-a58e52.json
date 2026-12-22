@@ -1,8 +1,8 @@
 {
  "id": "20261020-1830-a58e52",
  "file": "s/20261020-1830-a58e52.jpg",
- "quando": "2026-11-22T18:30+01:00",
- "stato": "pubblicata",
+ "quando": "2026-12-24T18:30+01:00",
+ "stato": "programmata",
  "tipo": "lista",
  "titolo": "Cosa succede alla festa",
  "sottotitolo": "Niente di complicato: un microfono e tanti invitati da far parlare.",
@@ -17,5 +17,5 @@
  "media_id": "17894334978459086",
  "pubblicata_il": "2026-11-22T17:30:47.447222+00:00",
  "errore": "",
- "riciclata": 2
+ "riciclata": 3
 }

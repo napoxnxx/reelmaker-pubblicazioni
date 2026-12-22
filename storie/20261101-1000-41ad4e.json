@@ -1,8 +1,8 @@
 {
  "id": "20261101-1000-41ad4e",
  "file": "s/20261101-1000-41ad4e.jpg",
- "quando": "2026-11-21T10:00+01:00",
- "stato": "pubblicata",
+ "quando": "2026-12-23T10:00+01:00",
+ "stato": "programmata",
  "tipo": "fotogramma",
  "titolo": "Il ricordo che resta dopo la festa",
  "sottotitolo": "Le foto finiscono in galleria, ma le battute degli amici al microfono le rivedi per sempre.",
@@ -13,5 +13,5 @@
  "media_id": "18079694927773478",
  "pubblicata_il": "2026-11-21T09:01:01.108979+00:00",
  "errore": "",
- "riciclata": 1
+ "riciclata": 2
 }

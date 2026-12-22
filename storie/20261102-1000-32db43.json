@@ -1,8 +1,8 @@
 {
  "id": "20261102-1000-32db43",
  "file": "s/20261102-1000-32db43.jpg",
- "quando": "2026-11-22T10:00+01:00",
- "stato": "pubblicata",
+ "quando": "2026-12-24T10:00+01:00",
+ "stato": "programmata",
  "tipo": "lista",
  "titolo": "Per il tuo 18 serve",
  "sottotitolo": "La ricetta è semplice, abbiamo già pensato a un ingrediente.",
@@ -17,5 +17,5 @@
  "media_id": "18002125323044030",
  "pubblicata_il": "2026-11-22T09:01:01.632756+00:00",
  "errore": "",
- "riciclata": 1
+ "riciclata": 2
 }
