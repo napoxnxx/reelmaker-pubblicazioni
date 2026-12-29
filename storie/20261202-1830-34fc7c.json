@@ -1,8 +1,8 @@
 {
  "id": "20261202-1830-34fc7c",
  "file": "s/20261202-1830-34fc7c.jpg",
- "quando": "2026-12-02T18:30+01:00",
- "stato": "pubblicata",
+ "quando": "2027-01-03T18:30+01:00",
+ "stato": "programmata",
  "tipo": "testo",
  "titolo": "Organizzi una festa?",
  "sottotitolo": "Aggiungi le interviste comiche: gli invitati si divertono e tu hai i video.",
@@ -12,5 +12,6 @@
  "versione_api": "v26.0",
  "media_id": "18231785587336139",
  "pubblicata_il": "2026-12-02T17:30:54.586057+00:00",
- "errore": ""
+ "errore": "",
+ "riciclata": 1
 }

@@ -1,8 +1,8 @@
 {
  "id": "20261129-1000-ebb5d0",
  "file": "s/20261129-1000-ebb5d0.jpg",
- "quando": "2026-11-29T10:00+01:00",
- "stato": "pubblicata",
+ "quando": "2026-12-31T10:00+01:00",
+ "stato": "programmata",
  "tipo": "testo",
  "titolo": "Ti sposi?",
  "sottotitolo": "Gli invitati che fanno gli auguri agli sposi davanti al nostro microfono. Da ridere.",
@@ -12,5 +12,6 @@
  "versione_api": "v26.0",
  "media_id": "17997134100065742",
  "pubblicata_il": "2026-11-29T09:01:03.451308+00:00",
- "errore": ""
+ "errore": "",
+ "riciclata": 1
 }

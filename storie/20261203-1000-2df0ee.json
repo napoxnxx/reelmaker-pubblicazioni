@@ -1,8 +1,8 @@
 {
  "id": "20261203-1000-2df0ee",
  "file": "s/20261203-1000-2df0ee.jpg",
- "quando": "2026-12-03T10:00+01:00",
- "stato": "pubblicata",
+ "quando": "2027-01-04T10:00+01:00",
+ "stato": "programmata",
  "tipo": "fotogramma",
  "titolo": "Gli auguri più assurdi li fanno i tuoi invitati",
  "sottotitolo": "Dediche, domande strane e risate: il ricordo più divertente della festa.",
@@ -12,5 +12,6 @@
  "versione_api": "v26.0",
  "media_id": "18020973239745705",
  "pubblicata_il": "2026-12-03T09:01:15.115696+00:00",
- "errore": ""
+ "errore": "",
+ "riciclata": 1
 }
